@@ -1,0 +1,26 @@
+{
+  "name": "smart-garbage-reporting-system",
+  "version": "1.0.0",
+  "description": "A web application for reporting garbage piles with AI-powered image detection and Kolhapur-restricted map",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "garbage",
+    "reporting",
+    "map",
+    "leaflet",
+    "kolhapur"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
