@@ -51,7 +51,3 @@ docker run -p 3000:3000 smart-garbage-reporting-system
 ## License
 
 MIT License
-
-## Author
-
-[Rohan Kapase](https://github.com/rohankapase)
